@@ -1,6 +1,4 @@
 
-## Real estate analytics platform
-
 # Background and Overview
 
 The biggest financial decision many individuals will make involves purchasing real estate. Be it their first house or secondary investment properties, lots of information need to be considered before making a purchase. There are a HUGE numbers of factors! 
