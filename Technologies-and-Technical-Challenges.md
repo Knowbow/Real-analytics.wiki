@@ -16,9 +16,9 @@ lists of counties, cities, ZIP codes, and neighborhoods, as well as latitude and
 ## Technical challenges
 
 #### Backend: MongoDB/Express
-User auth dada will be stored in documents on MongoDB. Certain Real estate data like national and state averages will also be stored onto MongoDB while keeping in mind a 512MB storage space limit.
+User auth dada will be stored in documents on MongoDB. Certain Real estate data like national and state averages will also be stored onto MongoDB while keeping in mind a 512MB storage space limit, and the terms of use agreement with Zillow defining rules about data storage, sharing, and manipulation.
 
 #### Frontend
-React/node.js should be able to display retrieved API data to display both current statistics as well display a trending statistic that includes historical data. 
+React/node.js should be able to display retrieved API data to display both current statistics as well display a trending statistic that includes historical data. React libraries for data visualization will be essential for polishing display pages.
 
 
